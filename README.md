@@ -10,7 +10,7 @@ Every number comes from cited physics, never from an AI at runtime.**
 ![Python](https://img.shields.io/badge/Python-3.14-3776AB)
 ![NumPy](https://img.shields.io/badge/NumPy%20%2F%20SciPy-core-013243)
 ![pint](https://img.shields.io/badge/units-pint-informational)
-![tests](https://img.shields.io/badge/tests-126-success)
+![tests](https://img.shields.io/badge/tests-3%2C900-success)
 
 ## The problem
 
