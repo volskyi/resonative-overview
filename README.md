@@ -3,8 +3,9 @@
 > **Source code is private.** This repository describes the platform and its design principles.
 > **Live:** [rn.volskyi.pro](https://rn.volskyi.pro)
 
-**A deterministic loudspeaker and room design platform. Every number comes from cited physics, not from
-forum folklore and not from an AI at runtime.**
+**An engineering platform for acoustic design. It brings scientific papers, formulas and component data into
+one knowledge base and calculates sound behaviour, geometry and materials with deterministic modules.
+Every number comes from cited physics, never from an AI at runtime.**
 
 ![Python](https://img.shields.io/badge/Python-3.14-3776AB)
 ![NumPy](https://img.shields.io/badge/NumPy%20%2F%20SciPy-core-013243)
